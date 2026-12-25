@@ -146,7 +146,7 @@
   }
   let tx0 = 0, ty0 = 0;
   dest.addEventListener('touchstart', e => { tx0 = e.touches[0].clientX; ty0 = e.touches[0].clientY; }, { passive: true });
-  dest.addEventListener('touchend', e => { const a = e.changedTouches[0].clientX - tx0, b = e.changedTouches[0].clientY - ty0; if (Math.abs(a) > 50 && Math.abs(a) > Math.abs(b) * 1.5) mostra(vez + (a < 0 ? 1 : -1), true); }, { passive: true });
+  dest.addEventListener('touchend', e => { const a = e.changedTouches[0].clientX - tx0, b = e.changedTouches[0].clientY - ty0; if (Math.abs(a) > 50 && Math.abs(a) > Math.abs(b) * 1.5) { mostra(vez + (a < 0 ? 1 : -1), true); $('#arraste').classList.add('visto'); } }, { passive: true });
   addEventListener('scroll', () => pede = true, { passive: true });
   let larg = innerWidth;
   addEventListener('resize', () => { pede = true; if (innerWidth !== larg) { larg = innerWidth; $$('[data-split]').forEach(e => { const on = e.classList.contains('on'); divide(e, tx(e.dataset.i)); e.classList.toggle('on', on); }); $$('.slide h3').forEach(h => divide(h, h.dataset.t)); } });

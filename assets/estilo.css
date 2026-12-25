@@ -239,3 +239,22 @@ dialog :focus-visible{outline-color:#111}
 .topo>*{pointer-events:auto}
 .topo::before{bottom:30px;pointer-events:none}
 @media(max-width:960px){.topo{padding-bottom:42px}.hero::after{background:linear-gradient(0deg,#0a0a0a 14%,#0a0a0ad9 34%,#0a0a0a00 62%)}}
+/* aviso de arrastar, só no celular; some depois do primeiro gesto */
+.arraste{display:none}
+@media(max-width:960px){
+  .slide{bottom:106px}
+  .arraste{position:absolute;left:var(--lado);bottom:68px;display:flex;align-items:center;gap:12px;font:400 13px/1 var(--m);color:#c4c2bb;pointer-events:none;transition:opacity .5s}
+  .arraste i{position:relative;width:34px;height:1px;background:#56544f;overflow:hidden}
+  .arraste i::after{content:"";position:absolute;inset:0;background:#fff;animation:arrasta 2.2s var(--sai) infinite}
+  .arraste.visto{opacity:0}
+}
+@keyframes arrasta{from{transform:translateX(100%)}70%,to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.arraste i::after{animation:none}}
+/* no PC, os nomes dos destaques ficam no topo da seção */
+@media(min-width:961px){
+  .passos{inset:88px var(--lado) auto;font-size:15px}
+  .passos button{color:#b5b3ac}.passos .on{color:#fff;font-weight:600}
+  .barra{background:#5d5b57}
+  .slide{bottom:60px}
+  .destaques .fixo::before{background:linear-gradient(#0a0a0a,#0a0a0ae6 130px,#0a0a0a00 230px),linear-gradient(0deg,#0a0a0a 8%,#0a0a0ad9 38%,#0a0a0a00 72%)}
+}

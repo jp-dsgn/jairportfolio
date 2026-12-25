@@ -3,7 +3,7 @@ window.EN = {
   title: 'Jair Antônio dos Santos | Oracle Cloud Engineer and Multicloud Architect',
   desc: 'Portfolio of Jair Antônio dos Santos: more than four decades in IT, from programming to cloud and multicloud architecture, with 35 selected projects.',
   alt: 'Jair Antônio dos Santos with arms crossed, wearing a black polo shirt',
-  skip: 'Skip to content',
+  skip: 'Skip to content', ar: 'Swipe sideways',
   n1: 'Profile', n2: 'Highlights', n3: 'Career', n4: 'Projects', n5: 'Skills', n6: 'Contact',
   h1: 'Technology transformation and business value',
   hm: '1982–2026, Brazil and international experience',
